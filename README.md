@@ -157,11 +157,11 @@ Great engineering extends beyond implementation — it brings together **archite
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Astrix10&theme=github_dark" alt="GitHub Profile Statistics" />
 </a>
 
-<!-- Most Used Languages -->
-<a href="https://github.com/Astrix10">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Astrix10&theme=github_dark" alt="Most Used Languages" />
-</a>
-
+<img
+  height="180"
+  src="https://gitshine.com/api/top-langs/?username=Astrix10&layout=compact&langs_count=8&theme=github_dark"
+  alt="Most Used Programming Languages"
+/>
 
 <table>
   <tr>
@@ -176,13 +176,13 @@ Great engineering extends beyond implementation — it brings together **archite
 
 <br/><br/>
 
-
-
-<!-- Contribution Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Astrix10&bg_color=090909&color=E8DFFF&line=FF6A00&point=B58AFF&area=true&area_color=8B5CF6&hide_border=true&custom_title=Contribution%20Activity" width="98%" alt="GitHub Contribution Activity Graph" />
+<img
+  src="https://gitshine.com/graph?username=Astrix10&bg_color=090909&color=E8DFFF&line=FF6A00&point=B58AFF&area=true&area_color=8B5CF6&hide_border=true&custom_title=Contribution%20Activity"
+  width="98%"
+  alt="GitHub Contribution Activity Graph"
+/>
 
 </div>
-
 
 
 ---
