@@ -7,11 +7,11 @@
 <br/>
 
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=3000&pause=900&color=8DEBFF&center=true&vCenter=true&width=900&lines=Software+Engineer;AI+Engineer;Applied+AI+%26+Intelligent+Systems;Distributed+Systems+%26+Cloud+Engineering;End-to-End+Product+Engineering" alt="Software Engineer, AI Engineer, Applied AI and Intelligent Systems, Distributed Systems and Cloud Engineering, End-to-End Product Engineering" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=3000&pause=900&color=91BFFF&center=true&vCenter=true&width=900&lines=Software+Engineer;AI+Engineer;Applied+AI+%26+Intelligent+Systems;Distributed+Systems+%26+Cloud+Engineering;End-to-End+Product+Engineering" alt="Software Engineer, AI Engineer, Applied AI and Intelligent Systems, Distributed Systems and Cloud Engineering, End-to-End Product Engineering" />
 
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=42&duration=1&pause=999999&color=FFD166&center=true&vCenter=true&width=650&height=80&lines=SAIKAT+DEY" alt="SAIKAT DEY" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=50&duration=1&pause=999999&color=FF9A5C&center=true&vCenter=true&width=950&height=100&lines=SAIKAT+DEY" alt="SAIKAT DEY" />
 </div>
 
 ### Software Engineer | AI-Driven Systems | Product Engineering
@@ -151,39 +151,58 @@ Great engineering extends beyond implementation — it brings together **archite
 
 <div align="center">
 
-
-<!-- GitHub Profile Summary -->
-<a href="https://github.com/Astrix10">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Astrix10&theme=github_dark" alt="GitHub Profile Statistics" />
-</a>
-
-<img
-  height="180"
-  src="https://gitshine.com/api/top-langs/?username=Astrix10&layout=compact&langs_count=8&theme=github_dark"
-  alt="Most Used Programming Languages"
-/>
-
-<table>
+<table width="100%" border="1" cellpadding="8" cellspacing="0">
   <tr>
-    <td align="center">
+    <td width="50%" align="center" valign="middle">
       <img
-        src="https://streak-stats.demolab.com?user=Astrix10&background=090909&hide_border=true&ring=FF4500&fire=FF8C00&currStreakLabel=B58AFF&sideLabels=C4A5FF&currStreakNum=FFF0D6&sideNums=FFB000&dates=9B8AAE"
+        src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Astrix10&theme=github_dark"
+        width="100%"
+        alt="GitHub Profile Statistics"
+      />
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img
+        src="https://gitshine.com/api/top-langs/?username=Astrix10&layout=compact&langs_count=8&theme=github_dark"
+        width="100%"
+        alt="Most Used Languages"
+      />
+    </td>
+  </tr>
+
+  <tr>
+    <td colspan="2" align="center">
+      <img
+        src="https://streak-stats.demolab.com?user=Astrix10&background=090909&hide_border=false&ring=FF4500&fire=FF8C00&currStreakLabel=B58AFF&sideLabels=C4A5FF&currStreakNum=FFF0D6&sideNums=FFB000&dates=9B8AAE"
+        width="100%"
         alt="GitHub Contribution Streak"
+      />
+    </td>
+  </tr>
+
+  <tr>
+    <td colspan="2" align="center">
+      <img
+        src="https://gitshine.com/graph?username=Astrix10&bg_color=090909&color=E8DFFF&line=FF6A00&point=B58AFF&area=true&area_color=8B5CF6&hide_border=false&custom_title=Contribution%20Activity"
+        width="100%"
+        alt="GitHub Contribution Activity"
       />
     </td>
   </tr>
 </table>
 
-<br/><br/>
+<!-- Most Active Repositories -->
 
-<img
-  src="https://gitshine.com/graph?username=Astrix10&bg_color=090909&color=E8DFFF&line=FF6A00&point=B58AFF&area=true&area_color=8B5CF6&hide_border=true&custom_title=Contribution%20Activity"
-  width="98%"
-  alt="GitHub Contribution Activity Graph"
-/>
+<h2>📦 Featured Repository Activity</h2>
+
+<a href="https://github.com/Astrix10?tab=repositories">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Astrix10&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"
+    width="100%"
+    alt="Repository and Contribution Statistics"
+  />
+</a>
 
 </div>
-
 
 ---
 
