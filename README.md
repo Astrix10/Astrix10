@@ -21,8 +21,8 @@ Building intelligent, scalable and production-oriented software systems.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-536DFF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saikat-dey-5a5848190)
 [![GitHub](https://img.shields.io/badge/GitHub-Astrix10-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Astrix10)
-[![Medium](https://img.shields.io/badge/Medium-Articles-FF6A00?style=for-the-badge&logo=medium&logoColor=white)](YOUR_MEDIUM_URL)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-FF4500?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL)
+[![Medium](https://img.shields.io/badge/Medium-Articles-FF6A00?style=for-the-badge&logo=medium&logoColor=white)](https://astrixx10.medium.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-FF4500?style=for-the-badge&logo=vercel&logoColor=white)](https://astrix.github.io)
 
 </div>
 
@@ -201,6 +201,17 @@ Great engineering extends beyond implementation — it brings together **archite
     alt="Repository and Contribution Statistics"
   />
 </a>
+
+<table width="100%">
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://komarev.com/ghpvc/?username=Astrix10&label=PROFILE%20VIEWS&color=8B00FF&style=for-the-badge" />
+    </td>
+    <td align="center" width="50%">
+      <img src="https://img.shields.io/github/followers/Astrix10?label=FOLLOWERS&color=8B00FF&style=for-the-badge" />
+    </td>
+  </tr>
+</table>
 
 </div>
 
